@@ -1,0 +1,2300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Master Contract Drafting & Freelancing | Lawctopus Law School</title>
+  <meta name="description" content="India's most comprehensive 6-month live course on contract drafting. Draft 24+ agreements, get mentored by India's top lawyers, and start earning as a legal freelancer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <style>
+    /* =========================================
+       RESET & BASE
+    ========================================= */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: #111827; background: #fff; line-height: 1.6; overflow-x: hidden;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; }
+
+    /* =========================================
+       CSS VARIABLES
+    ========================================= */
+    :root {
+      --primary: #4F46E5;
+      --accent: #7C3AED;
+      --bg: #FFFFFF;
+      --bg-secondary: #F8FAFC;
+      --text: #111827;
+      --muted: #6B7280;
+      --success: #10B981;
+      --warning: #F59E0B;
+      --danger: #EF4444;
+      --navy: #0D1117;
+      --navy-2: #161B27;
+      --gradient: linear-gradient(135deg, #4F46E5 0%, #7C3AED 100%);
+      --radius: 16px;
+      --radius-lg: 24px;
+      --radius-xl: 32px;
+      --shadow-sm: 0 1px 2px rgba(0,0,0,0.05), 0 4px 12px rgba(0,0,0,0.06);
+      --shadow: 0 4px 16px rgba(0,0,0,0.08), 0 1px 4px rgba(0,0,0,0.04);
+      --shadow-lg: 0 12px 40px rgba(0,0,0,0.12), 0 4px 12px rgba(0,0,0,0.06);
+      --shadow-xl: 0 24px 72px rgba(0,0,0,0.16);
+    }
+
+    /* =========================================
+       TYPOGRAPHY
+    ========================================= */
+    h1 { font-size: clamp(2.6rem, 5.5vw, 4.2rem); font-weight: 800; line-height: 1.08; letter-spacing: -0.03em; }
+    h2 { font-size: clamp(1.8rem, 3.2vw, 2.75rem); font-weight: 700; line-height: 1.15; letter-spacing: -0.02em; }
+    h3 { font-size: clamp(1.15rem, 2vw, 1.4rem); font-weight: 700; line-height: 1.3; letter-spacing: -0.01em; }
+    h4 { font-size: 1rem; font-weight: 700; }
+    p { color: var(--muted); line-height: 1.75; }
+    .gradient-text {
+      background: linear-gradient(135deg, #818CF8 0%, #C084FC 50%, #F9A8D4 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+    }
+
+    /* =========================================
+       LAYOUT
+    ========================================= */
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+    .section { padding: 100px 0; }
+    .section-sm { padding: 64px 0; }
+    .section-header { margin-bottom: 64px; }
+    .section-header.center { text-align: center; }
+    .section-header.center .section-desc { margin: 0 auto; }
+    .section-label {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--primary); background: rgba(79, 70, 229, 0.08);
+      padding: 6px 14px; border-radius: 100px; margin-bottom: 16px;
+    }
+    .section-title { color: var(--text); margin-bottom: 16px; }
+    .section-desc { font-size: 1.1rem; max-width: 580px; color: var(--muted); }
+
+    /* =========================================
+       BUTTONS
+    ========================================= */
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 14px 28px; border-radius: 12px;
+      font-size: 15px; font-weight: 700;
+      text-decoration: none; cursor: pointer; border: none;
+      transition: all 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+      white-space: nowrap; letter-spacing: -0.01em;
+    }
+    .btn-primary {
+      background: var(--gradient); color: white;
+      box-shadow: 0 4px 20px rgba(79, 70, 229, 0.45);
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(79, 70, 229, 0.55); }
+    .btn-ghost {
+      background: rgba(255,255,255,0.08); color: rgba(255,255,255,0.85);
+      border: 1px solid rgba(255,255,255,0.15); backdrop-filter: blur(10px);
+    }
+    .btn-ghost:hover { background: rgba(255,255,255,0.14); transform: translateY(-2px); }
+    .btn-outline { background: transparent; color: var(--primary); border: 2px solid var(--primary); }
+    .btn-outline:hover { background: var(--primary); color: white; transform: translateY(-2px); }
+    .btn-lg { padding: 18px 36px; font-size: 17px; border-radius: 14px; }
+    .btn-xl { padding: 22px 48px; font-size: 19px; border-radius: 16px; }
+
+    /* =========================================
+       NAVBAR
+    ========================================= */
+    .nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      padding: 20px 0; transition: all 0.3s ease;
+    }
+    .nav.scrolled {
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px);
+      border-bottom: 1px solid rgba(0,0,0,0.07);
+      padding: 12px 0; box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+    }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+    .nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .nav-logo-icon {
+      width: 34px; height: 34px; border-radius: 9px;
+      background: var(--gradient); display: flex; align-items: center;
+      justify-content: center; color: white; font-weight: 800; font-size: 13px;
+    }
+    .nav-logo-text { font-weight: 800; font-size: 17px; color: white; transition: color 0.3s; letter-spacing: -0.02em; }
+    .nav.scrolled .nav-logo-text { color: var(--text); }
+    .nav-links { display: flex; align-items: center; gap: 2px; list-style: none; }
+    .nav-links a {
+      text-decoration: none; font-size: 14px; font-weight: 600;
+      padding: 7px 13px; border-radius: 9px;
+      color: rgba(255,255,255,0.72); transition: all 0.2s;
+    }
+    .nav.scrolled .nav-links a { color: var(--muted); }
+    .nav-links a:hover { background: rgba(255,255,255,0.1); color: white; }
+    .nav.scrolled .nav-links a:hover { background: var(--bg-secondary); color: var(--text); }
+    .nav-enroll {
+      background: var(--gradient); color: white;
+      padding: 10px 20px; border-radius: 10px;
+      font-size: 14px; font-weight: 700; text-decoration: none;
+      transition: all 0.2s; box-shadow: 0 4px 12px rgba(79, 70, 229, 0.3);
+    }
+    .nav-enroll:hover { transform: translateY(-1px); box-shadow: 0 6px 18px rgba(79, 70, 229, 0.4); }
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; background: none; border: none; }
+    .hamburger span { width: 22px; height: 2px; background: white; border-radius: 2px; transition: all 0.3s; display: block; }
+    .nav.scrolled .hamburger span { background: var(--text); }
+    .mobile-menu {
+      display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+      background: white; z-index: 999; padding: 80px 24px 40px;
+      flex-direction: column; gap: 8px;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      text-decoration: none; font-size: 22px; font-weight: 700;
+      color: var(--text); padding: 12px 0; border-bottom: 1px solid rgba(0,0,0,0.06);
+    }
+    .mobile-menu-close {
+      position: absolute; top: 20px; right: 24px;
+      font-size: 28px; cursor: pointer; background: none; border: none; color: var(--text);
+    }
+
+    /* =========================================
+       HERO
+    ========================================= */
+    .hero {
+      position: relative; min-height: 100vh;
+      display: flex; align-items: center;
+      background: var(--navy); overflow: hidden;
+    }
+    .hero-bg-grid {
+      position: absolute; inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+      background-size: 80px 80px;
+    }
+    .hero-glow-1 {
+      position: absolute; width: 700px; height: 700px;
+      border-radius: 50%; top: -200px; left: -150px;
+      background: radial-gradient(circle, rgba(79, 70, 229, 0.35) 0%, transparent 70%);
+      animation: slowFloat 10s ease-in-out infinite;
+    }
+    .hero-glow-2 {
+      position: absolute; width: 500px; height: 500px;
+      border-radius: 50%; bottom: -100px; right: -100px;
+      background: radial-gradient(circle, rgba(124, 58, 237, 0.3) 0%, transparent 70%);
+      animation: slowFloat 13s ease-in-out infinite reverse;
+    }
+    .hero-glow-3 {
+      position: absolute; width: 400px; height: 400px;
+      border-radius: 50%; top: 50%; right: 25%;
+      background: radial-gradient(circle, rgba(99, 102, 241, 0.2) 0%, transparent 70%);
+      animation: slowFloat 8s ease-in-out infinite 4s;
+    }
+    @keyframes slowFloat {
+      0%, 100% { transform: translate(0, 0); }
+      33% { transform: translate(40px, -40px); }
+      66% { transform: translate(-30px, 30px); }
+    }
+    .hero-content {
+      position: relative; z-index: 2;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 72px;
+      align-items: center; max-width: 1200px; margin: 0 auto; padding: 120px 24px 80px;
+      width: 100%;
+    }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(79, 70, 229, 0.15); border: 1px solid rgba(79, 70, 229, 0.35);
+      color: #a5b4fc; padding: 8px 16px; border-radius: 100px;
+      font-size: 13px; font-weight: 700; margin-bottom: 28px;
+      backdrop-filter: blur(10px); letter-spacing: 0.01em;
+    }
+    .badge-pulse { width: 7px; height: 7px; border-radius: 50%; background: #10B981; animation: pulse 2s infinite; flex-shrink: 0; }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgba(16,185,129,0.4); }
+      50% { opacity: 0.7; box-shadow: 0 0 0 5px rgba(16,185,129,0); }
+    }
+    .hero-title { color: white; margin-bottom: 24px; }
+    .hero-subtitle { font-size: 1.15rem; color: rgba(255,255,255,0.6); margin-bottom: 40px; line-height: 1.75; max-width: 520px; }
+    .hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 48px; }
+    .trust-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .trust-item {
+      display: flex; align-items: center; gap: 12px;
+      background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.09);
+      border-radius: 12px; padding: 12px 16px; backdrop-filter: blur(10px);
+    }
+    .trust-emoji { font-size: 22px; }
+    .trust-item strong { display: block; color: white; font-size: 14px; font-weight: 700; line-height: 1.2; }
+    .trust-item span { color: rgba(255,255,255,0.45); font-size: 12px; font-weight: 500; }
+
+    /* Hero Right Visual */
+    .hero-visual { position: relative; }
+    .hero-card {
+      background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 24px; padding: 28px; backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+    }
+    .hc-row { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; }
+    .hc-title { color: white; font-weight: 800; font-size: 17px; }
+    .hc-pill {
+      background: rgba(16,185,129,0.18); color: #34d399;
+      border: 1px solid rgba(16,185,129,0.3);
+      padding: 4px 12px; border-radius: 100px; font-size: 12px; font-weight: 700;
+    }
+    .hc-stats-row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 20px; }
+    .hc-stat {
+      background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 14px; padding: 18px; text-align: center;
+    }
+    .hc-stat-val { font-size: 30px; font-weight: 800; color: white; letter-spacing: -0.03em; }
+    .hc-stat-key { font-size: 12px; color: rgba(255,255,255,0.45); margin-top: 4px; font-weight: 500; }
+    .hc-divider { height: 1px; background: rgba(255,255,255,0.08); margin-bottom: 18px; }
+    .hc-list { display: flex; flex-direction: column; gap: 10px; }
+    .hc-item {
+      display: flex; align-items: center; gap: 10px;
+      color: rgba(255,255,255,0.7); font-size: 13.5px; font-weight: 500;
+    }
+    .hc-dot {
+      width: 20px; height: 20px; border-radius: 50%;
+      background: rgba(16,185,129,0.18); color: #34d399;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 11px; font-weight: 700; flex-shrink: 0;
+    }
+    .float-card-1 {
+      position: absolute; top: -22px; right: -18px;
+      background: white; border-radius: 14px; padding: 12px 16px;
+      box-shadow: 0 12px 40px rgba(0,0,0,0.35);
+      display: flex; align-items: center; gap: 10px;
+      animation: floatUp 3.5s ease-in-out infinite;
+    }
+    .float-card-2 {
+      position: absolute; bottom: 30px; left: -24px;
+      background: white; border-radius: 14px; padding: 12px 16px;
+      box-shadow: 0 12px 40px rgba(0,0,0,0.35);
+      display: flex; align-items: center; gap: 10px;
+      animation: floatUp 4s ease-in-out infinite 1.2s;
+    }
+    @keyframes floatUp {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+    .fc-icon {
+      width: 36px; height: 36px; border-radius: 10px;
+      display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0;
+    }
+    .fc-icon.purple { background: rgba(124, 58, 237, 0.1); }
+    .fc-icon.green { background: rgba(16, 185, 129, 0.1); }
+    .fc-icon.amber { background: rgba(245, 158, 11, 0.1); }
+    .fc-label { font-size: 15px; font-weight: 800; color: var(--text); letter-spacing: -0.02em; }
+    .fc-sub { font-size: 11px; color: var(--muted); font-weight: 500; }
+
+    /* =========================================
+       STATS BAR
+    ========================================= */
+    .stats-bar { background: var(--bg-secondary); border-top: 1px solid rgba(0,0,0,0.06); border-bottom: 1px solid rgba(0,0,0,0.06); }
+    .stats-grid {
+      display: grid; grid-template-columns: repeat(6, 1fr);
+      max-width: 1200px; margin: 0 auto; padding: 0 24px;
+    }
+    .stat-item { text-align: center; padding: 28px 16px; border-right: 1px solid rgba(0,0,0,0.07); }
+    .stat-item:last-child { border-right: none; }
+    .stat-num { font-size: 1.9rem; font-weight: 800; color: var(--primary); letter-spacing: -0.03em; margin-bottom: 4px; }
+    .stat-lbl { font-size: 12.5px; color: var(--muted); font-weight: 600; }
+
+    /* =========================================
+       TRUSTED BY
+    ========================================= */
+    .trusted-section { background: var(--bg); }
+    .trusted-logos { display: flex; align-items: center; justify-content: center; gap: 40px; flex-wrap: wrap; margin-top: 40px; }
+    .trusted-logo {
+      font-size: 14px; font-weight: 700; color: #9CA3AF;
+      letter-spacing: 0.04em; text-transform: uppercase;
+      padding: 12px 24px; border-radius: 10px;
+      border: 1px solid rgba(0,0,0,0.08); background: var(--bg-secondary);
+      transition: all 0.2s;
+    }
+    .trusted-logo:hover { color: var(--text); border-color: rgba(0,0,0,0.15); }
+
+    /* =========================================
+       WHY SECTION
+    ========================================= */
+    .why-section { background: var(--bg-secondary); }
+    .why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+    .problem-list { display: flex; flex-direction: column; gap: 16px; margin: 24px 0 36px; }
+    .problem-item {
+      display: flex; align-items: flex-start; gap: 16px;
+      padding: 20px; background: white; border-radius: 16px;
+      border: 1px solid rgba(0,0,0,0.06); box-shadow: var(--shadow-sm);
+    }
+    .problem-icon { font-size: 26px; flex-shrink: 0; }
+    .problem-item h4 { font-size: 15px; margin-bottom: 4px; color: var(--text); }
+    .problem-item p { font-size: 13.5px; }
+    .solution-card {
+      background: linear-gradient(135deg, rgba(79,70,229,0.07), rgba(124,58,237,0.05));
+      border: 1px solid rgba(79,70,229,0.18); border-radius: 20px; padding: 28px;
+    }
+    .solution-card h4 { color: var(--primary); font-size: 17px; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+    .solution-card p { font-size: 14.5px; line-height: 1.75; }
+    .why-visual { position: relative; }
+    .why-main-card {
+      background: white; border-radius: 24px; padding: 36px;
+      box-shadow: var(--shadow-xl); border: 1px solid rgba(0,0,0,0.06);
+    }
+    .wmcard-header { display: flex; align-items: center; gap: 16px; margin-bottom: 28px; }
+    .wmcard-icon {
+      width: 56px; height: 56px; border-radius: 16px;
+      background: var(--gradient); display: flex; align-items: center;
+      justify-content: center; font-size: 28px;
+    }
+    .wmcard-header h3 { font-size: 19px; color: var(--text); }
+    .wmcard-header p { font-size: 13px; color: var(--muted); margin-top: 2px; }
+    .wmcard-skills { display: flex; flex-direction: column; gap: 14px; }
+    .skill-bar-item {}
+    .skill-bar-label { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+    .skill-bar-label span { font-size: 13px; font-weight: 600; color: var(--text); }
+    .skill-bar-label strong { font-size: 13px; font-weight: 700; color: var(--primary); }
+    .skill-bar-track { height: 8px; background: var(--bg-secondary); border-radius: 100px; overflow: hidden; }
+    .skill-bar-fill { height: 100%; border-radius: 100px; background: var(--gradient); transition: width 1.5s ease; }
+
+    /* =========================================
+       OUTCOMES
+    ========================================= */
+    .outcomes-section { background: var(--bg); }
+    .outcomes-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .outcome-card {
+      background: var(--bg-secondary); border-radius: 20px; padding: 32px;
+      border: 1px solid rgba(0,0,0,0.06); transition: all 0.3s ease; position: relative; overflow: hidden;
+    }
+    .outcome-card::after {
+      content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+      background: var(--gradient); transform: scaleX(0); transform-origin: left; transition: transform 0.3s ease;
+    }
+    .outcome-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-lg); background: white; }
+    .outcome-card:hover::after { transform: scaleX(1); }
+    .outcome-icon {
+      width: 56px; height: 56px; border-radius: 16px;
+      background: rgba(79, 70, 229, 0.1); display: flex; align-items: center;
+      justify-content: center; font-size: 28px; margin-bottom: 20px;
+    }
+    .outcome-card h3 { font-size: 17px; margin-bottom: 10px; color: var(--text); }
+    .outcome-card p { font-size: 13.5px; line-height: 1.7; }
+
+    /* =========================================
+       WHO SHOULD JOIN
+    ========================================= */
+    .who-section { background: var(--bg-secondary); }
+    .who-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .who-card {
+      background: white; border-radius: 20px; padding: 28px;
+      text-align: center; border: 2px solid transparent;
+      transition: all 0.3s ease; box-shadow: var(--shadow-sm);
+    }
+    .who-card:hover { border-color: var(--primary); transform: translateY(-8px); box-shadow: var(--shadow-lg); }
+    .who-emoji { font-size: 44px; margin-bottom: 16px; display: block; }
+    .who-card h3 { font-size: 16px; margin-bottom: 10px; color: var(--text); }
+    .who-card p { font-size: 13px; line-height: 1.65; }
+
+    /* =========================================
+       WHAT YOU'LL LEARN
+    ========================================= */
+    .learn-section { background: var(--bg); }
+    .learn-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .learn-item {
+      display: flex; align-items: flex-start; gap: 14px;
+      padding: 20px; background: var(--bg-secondary); border-radius: 14px;
+      border: 1px solid rgba(0,0,0,0.05); transition: all 0.2s ease;
+    }
+    .learn-item:hover { box-shadow: var(--shadow); background: white; transform: translateY(-3px); }
+    .learn-num {
+      width: 34px; height: 34px; border-radius: 9px;
+      background: var(--gradient); color: white;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 13px; font-weight: 800; flex-shrink: 0;
+    }
+    .learn-item h4 { font-size: 14px; margin-bottom: 3px; color: var(--text); }
+    .learn-item p { font-size: 12.5px; line-height: 1.6; }
+
+    /* =========================================
+       CURRICULUM
+    ========================================= */
+    .curriculum-section { background: var(--bg-secondary); }
+    .curriculum-list { display: flex; flex-direction: column; gap: 14px; }
+    .month-card { background: white; border-radius: 18px; border: 1px solid rgba(0,0,0,0.07); overflow: hidden; transition: all 0.3s ease; }
+    .month-card.active { border-color: rgba(79,70,229,0.4); box-shadow: 0 0 0 3px rgba(79,70,229,0.09); }
+    .month-header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 22px 28px; cursor: pointer; background: white; transition: background 0.2s; user-select: none;
+    }
+    .month-header:hover { background: var(--bg-secondary); }
+    .month-left { display: flex; align-items: center; gap: 18px; }
+    .month-badge {
+      width: 46px; height: 46px; border-radius: 13px; background: var(--gradient);
+      color: white; display: flex; align-items: center; justify-content: center;
+      font-size: 13px; font-weight: 800; flex-shrink: 0;
+    }
+    .month-info h3 { font-size: 16px; color: var(--text); margin-bottom: 2px; }
+    .month-info p { font-size: 12.5px; color: var(--muted); }
+    .month-right { display: flex; align-items: center; gap: 16px; }
+    .month-tags { display: flex; gap: 8px; }
+    .month-tag {
+      font-size: 11px; font-weight: 700; padding: 4px 10px;
+      border-radius: 100px; white-space: nowrap;
+    }
+    .month-tag.live { background: rgba(79,70,229,0.08); color: var(--primary); }
+    .month-tag.rec { background: rgba(16,185,129,0.1); color: #059669; }
+    .month-chevron {
+      width: 30px; height: 30px; border-radius: 8px; background: var(--bg-secondary);
+      display: flex; align-items: center; justify-content: center;
+      transition: all 0.3s; color: var(--muted); font-size: 18px; font-weight: 700;
+    }
+    .month-card.active .month-chevron { background: var(--primary); color: white; transform: rotate(180deg); }
+    .month-body { max-height: 0; overflow: hidden; transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+    .month-body.open { max-height: 1200px; }
+    .month-body-inner { padding: 20px 28px 24px; border-top: 1px solid rgba(0,0,0,0.06); }
+    .module-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .module-section h5 { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); font-weight: 700; margin-bottom: 10px; }
+    .module-list { display: flex; flex-direction: column; gap: 6px; }
+    .module-item {
+      display: flex; align-items: flex-start; gap: 10px;
+      font-size: 13px; color: var(--text); line-height: 1.5; padding: 8px 12px;
+      background: var(--bg-secondary); border-radius: 8px;
+    }
+    .mod-check { color: var(--success); font-size: 13px; flex-shrink: 0; margin-top: 1px; }
+
+    /* =========================================
+       FACULTY
+    ========================================= */
+    .faculty-section { background: var(--bg); }
+    .faculty-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .faculty-card {
+      background: white; border-radius: 24px; padding: 32px;
+      border: 1px solid rgba(0,0,0,0.06); box-shadow: var(--shadow-sm);
+      transition: all 0.3s ease; position: relative; overflow: hidden;
+    }
+    .faculty-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-xl); }
+    .faculty-avatar {
+      width: 68px; height: 68px; border-radius: 18px; margin-bottom: 16px;
+      background: linear-gradient(135deg, rgba(79,70,229,0.12), rgba(124,58,237,0.1));
+      display: flex; align-items: center; justify-content: center; font-size: 32px;
+    }
+    .faculty-name { font-size: 17px; font-weight: 800; color: var(--text); margin-bottom: 3px; }
+    .faculty-role { font-size: 12.5px; color: var(--primary); font-weight: 700; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.04em; }
+    .faculty-bio { font-size: 13px; line-height: 1.7; color: var(--muted); margin-bottom: 16px; }
+    .faculty-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .faculty-tag {
+      background: var(--bg-secondary); padding: 4px 10px;
+      border-radius: 7px; font-size: 11px; font-weight: 700;
+      color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em;
+    }
+    .faculty-see-all { text-align: center; margin-top: 40px; }
+
+    /* =========================================
+       TESTIMONIALS
+    ========================================= */
+    .testimonials-section { background: var(--navy); overflow: hidden; }
+    .testimonials-section .section-label { background: rgba(165, 180, 252, 0.12); color: #a5b4fc; }
+    .testimonials-section h2 { color: white; }
+    .testimonials-section .section-desc { color: rgba(255,255,255,0.45); }
+    .testimonials-wrapper { overflow: hidden; margin: 0 -24px; padding: 0 24px; }
+    .testimonials-track { display: flex; gap: 20px; transition: transform 0.55s cubic-bezier(0.4, 0, 0.2, 1); }
+    .testimonial-card {
+      flex: 0 0 calc(33.333% - 14px);
+      background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.09);
+      border-radius: 22px; padding: 28px; backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    }
+    .t-stars { color: #F59E0B; font-size: 16px; margin-bottom: 16px; letter-spacing: 2px; }
+    .t-quote { font-size: 14.5px; color: rgba(255,255,255,0.75); line-height: 1.75; margin-bottom: 22px; font-style: italic; }
+    .t-author { display: flex; align-items: center; gap: 14px; }
+    .t-avatar {
+      width: 44px; height: 44px; border-radius: 50%; flex-shrink: 0;
+      background: var(--gradient); display: flex; align-items: center;
+      justify-content: center; font-size: 20px;
+    }
+    .t-name { font-size: 14px; font-weight: 800; color: white; }
+    .t-role { font-size: 12px; color: rgba(255,255,255,0.4); margin-top: 2px; }
+    .carousel-controls { display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 36px; }
+    .carousel-dot {
+      width: 8px; height: 8px; border-radius: 100px; background: rgba(255,255,255,0.18);
+      cursor: pointer; transition: all 0.3s ease; border: none; padding: 0;
+    }
+    .carousel-dot.active { background: var(--primary); width: 24px; }
+    .carousel-arrows { display: flex; gap: 10px; }
+    .carousel-arrow {
+      width: 40px; height: 40px; border-radius: 12px;
+      background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12);
+      color: rgba(255,255,255,0.7); cursor: pointer; font-size: 18px;
+      display: flex; align-items: center; justify-content: center; transition: all 0.2s;
+    }
+    .carousel-arrow:hover { background: var(--primary); border-color: var(--primary); color: white; }
+
+    /* =========================================
+       COMPARISON
+    ========================================= */
+    .comparison-section { background: var(--bg-secondary); }
+    .comparison-wrapper { overflow-x: auto; border-radius: 20px; box-shadow: var(--shadow-lg); }
+    .comparison-table { width: 100%; border-collapse: collapse; min-width: 600px; }
+    .comparison-table thead th { padding: 20px 24px; text-align: left; font-size: 15px; font-weight: 800; }
+    .comparison-table thead th:first-child { background: var(--navy); color: rgba(255,255,255,0.5); border-radius: 20px 0 0 0; }
+    .comparison-table thead th:nth-child(2) { background: #1e2a3a; color: rgba(255,255,255,0.6); }
+    .comparison-table thead th:last-child { background: var(--gradient); color: white; border-radius: 0 20px 0 0; position: relative; }
+    .comparison-table thead th:last-child::after {
+      content: '✦ RECOMMENDED'; position: absolute; top: -12px; left: 50%; transform: translateX(-50%);
+      background: var(--warning); color: white; font-size: 10px; padding: 3px 10px;
+      border-radius: 100px; white-space: nowrap; font-weight: 800; letter-spacing: 0.05em;
+    }
+    .comparison-table tbody tr { border-bottom: 1px solid rgba(0,0,0,0.06); }
+    .comparison-table tbody tr:last-child { border-bottom: none; }
+    .comparison-table tbody td { padding: 15px 24px; font-size: 14px; background: white; }
+    .comparison-table tbody td:first-child { color: var(--muted); font-weight: 600; }
+    .comparison-table tbody td:last-child { background: rgba(79,70,229,0.04); font-weight: 700; color: var(--text); }
+    .comparison-table tbody tr:last-child td:first-child { border-radius: 0 0 0 20px; }
+    .comparison-table tbody tr:last-child td:last-child { border-radius: 0 0 20px 0; }
+    .yes { color: var(--success); font-size: 18px; font-weight: 700; }
+    .no { color: #D1D5DB; font-size: 18px; }
+
+    /* =========================================
+       COURSE FEATURES
+    ========================================= */
+    .features-section { background: var(--bg); }
+    .features-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .feature-card {
+      text-align: center; padding: 32px 20px; border-radius: 18px;
+      background: var(--bg-secondary); border: 1px solid rgba(0,0,0,0.06);
+      transition: all 0.3s ease;
+    }
+    .feature-card:hover { background: white; box-shadow: var(--shadow-lg); transform: translateY(-6px); }
+    .feature-emoji { font-size: 36px; margin-bottom: 14px; display: block; }
+    .feature-card h3 { font-size: 14.5px; margin-bottom: 8px; color: var(--text); }
+    .feature-card p { font-size: 12.5px; line-height: 1.6; }
+
+    /* =========================================
+       BONUS / AI SECTION
+    ========================================= */
+    .bonus-section { background: var(--navy); position: relative; overflow: hidden; }
+    .bonus-section::before {
+      content: ''; position: absolute; inset: 0;
+      background: radial-gradient(ellipse at 25% 60%, rgba(79,70,229,0.28) 0%, transparent 55%),
+                  radial-gradient(ellipse at 75% 40%, rgba(124,58,237,0.22) 0%, transparent 55%);
+    }
+    .bonus-section .section-label { background: rgba(165,180,252,0.12); color: #a5b4fc; }
+    .bonus-section h2 { color: white; }
+    .bonus-section .section-desc { color: rgba(255,255,255,0.45); }
+    .bonus-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; position: relative; z-index: 1; }
+    .bonus-card {
+      background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.09);
+      border-radius: 20px; padding: 26px; backdrop-filter: blur(10px); transition: all 0.3s ease;
+    }
+    .bonus-card:hover { background: rgba(255,255,255,0.07); transform: translateY(-5px); }
+    .bonus-emoji { font-size: 34px; margin-bottom: 14px; display: block; }
+    .bonus-card h3 { font-size: 16px; font-weight: 800; color: white; margin-bottom: 8px; }
+    .bonus-card p { font-size: 13.5px; color: rgba(255,255,255,0.55); line-height: 1.7; }
+    .bonus-value-tag {
+      display: inline-flex; align-items: center; gap: 5px; margin-top: 14px;
+      padding: 5px 12px; border-radius: 100px; font-size: 12px; font-weight: 700;
+      background: rgba(16,185,129,0.14); color: #34d399; border: 1px solid rgba(16,185,129,0.2);
+    }
+
+    /* =========================================
+       PRICING
+    ========================================= */
+    .pricing-section { background: var(--bg-secondary); }
+    .pricing-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 64px; align-items: center; }
+    .pricing-left h2 { margin-bottom: 18px; }
+    .pricing-left > p { font-size: 1.05rem; margin-bottom: 36px; }
+    .guarantee-list { display: flex; flex-direction: column; gap: 18px; }
+    .guarantee-item { display: flex; align-items: flex-start; gap: 14px; }
+    .gi-icon { font-size: 24px; flex-shrink: 0; }
+    .gi-text h4 { font-size: 15px; font-weight: 700; margin-bottom: 2px; color: var(--text); }
+    .gi-text p { font-size: 13px; color: var(--muted); }
+    .pricing-card {
+      background: var(--navy); border-radius: 28px; padding: 40px;
+      box-shadow: 0 32px 80px rgba(13, 17, 23, 0.5); position: relative; overflow: hidden;
+    }
+    .pricing-card::before {
+      content: ''; position: absolute; inset: 0;
+      background: radial-gradient(ellipse at 70% 10%, rgba(124,58,237,0.45) 0%, transparent 60%);
+    }
+    .pc-content { position: relative; z-index: 1; }
+    .pc-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      background: rgba(245, 158, 11, 0.18); color: #fbbf24;
+      border: 1px solid rgba(245, 158, 11, 0.3);
+      padding: 6px 14px; border-radius: 100px; font-size: 12px; font-weight: 800;
+      margin-bottom: 22px; letter-spacing: 0.03em;
+    }
+    .pc-title { font-size: 22px; font-weight: 800; color: white; margin-bottom: 6px; }
+    .pc-subtitle { font-size: 14px; color: rgba(255,255,255,0.45); margin-bottom: 28px; }
+    .pc-price-row { margin-bottom: 10px; }
+    .pc-original { font-size: 16px; color: rgba(255,255,255,0.25); text-decoration: line-through; margin-bottom: 4px; }
+    .pc-main-price { font-size: 54px; font-weight: 800; color: white; letter-spacing: -0.04em; line-height: 1; }
+    .pc-per { font-size: 16px; color: rgba(255,255,255,0.4); }
+    .pc-save {
+      display: inline-flex; align-items: center; gap: 6px; margin-bottom: 28px;
+      padding: 6px 14px; border-radius: 100px; font-size: 13px; font-weight: 700;
+      background: rgba(16,185,129,0.18); color: #34d399; border: 1px solid rgba(16,185,129,0.25);
+    }
+    .pc-divider { height: 1px; background: rgba(255,255,255,0.08); margin-bottom: 22px; }
+    .pc-includes-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: rgba(255,255,255,0.3); font-weight: 700; margin-bottom: 14px; }
+    .pc-features { display: flex; flex-direction: column; gap: 10px; margin-bottom: 28px; }
+    .pc-feat { display: flex; align-items: center; gap: 12px; font-size: 14px; color: rgba(255,255,255,0.78); }
+    .pc-feat .chk { color: #34d399; font-size: 15px; }
+    .pc-cta {
+      display: block; width: 100%; background: var(--gradient); color: white;
+      text-align: center; padding: 19px; border-radius: 14px; font-size: 18px; font-weight: 800;
+      text-decoration: none; margin-bottom: 14px; letter-spacing: -0.01em;
+      box-shadow: 0 8px 32px rgba(79,70,229,0.55); transition: all 0.3s;
+    }
+    .pc-cta:hover { transform: translateY(-3px); box-shadow: 0 14px 44px rgba(79,70,229,0.65); }
+    .pc-footer { text-align: center; }
+    .pc-footer p { font-size: 12.5px; color: rgba(255,255,255,0.3); margin-bottom: 12px; }
+    .pc-secure { display: flex; justify-content: center; align-items: center; gap: 18px; }
+    .pc-secure-item { display: flex; align-items: center; gap: 6px; font-size: 12px; color: rgba(255,255,255,0.3); }
+    .pc-emi { 
+      background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 10px; padding: 12px 16px; text-align: center; margin-bottom: 18px;
+    }
+    .pc-emi p { font-size: 13px; color: rgba(255,255,255,0.55); }
+    .pc-emi strong { color: rgba(255,255,255,0.85); }
+
+    /* =========================================
+       FAQ
+    ========================================= */
+    .faq-section { background: var(--bg); }
+    .faq-layout { display: grid; grid-template-columns: 1fr 1.6fr; gap: 64px; align-items: start; }
+    .faq-side h2 { margin-bottom: 16px; }
+    .faq-side p { font-size: 1rem; margin-bottom: 28px; }
+    .faq-contact {
+      background: var(--bg-secondary); border-radius: 16px; padding: 22px;
+      border: 1px solid rgba(0,0,0,0.07);
+    }
+    .faq-contact h4 { font-size: 15px; margin-bottom: 8px; color: var(--text); }
+    .faq-contact p { font-size: 13px; color: var(--muted); }
+    .faq-contact a { color: var(--primary); font-weight: 700; text-decoration: none; }
+    .faq-list { display: flex; flex-direction: column; gap: 10px; }
+    .faq-item {
+      border-radius: 14px; overflow: hidden; border: 1px solid rgba(0,0,0,0.07);
+      background: white; transition: all 0.2s;
+    }
+    .faq-item.active { border-color: rgba(79,70,229,0.35); box-shadow: 0 0 0 3px rgba(79,70,229,0.08); }
+    .faq-question {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 19px 22px; cursor: pointer; font-size: 15px; font-weight: 700;
+      color: var(--text); user-select: none; gap: 16px;
+    }
+    .faq-plus { font-size: 22px; color: var(--muted); transition: all 0.3s ease; flex-shrink: 0; font-weight: 400; }
+    .faq-item.active .faq-plus { transform: rotate(45deg); color: var(--primary); }
+    .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+    .faq-answer.open { max-height: 400px; }
+    .faq-answer-inner { padding: 0 22px 20px; font-size: 14px; color: var(--muted); line-height: 1.75; border-top: 1px solid rgba(0,0,0,0.06); padding-top: 16px; }
+
+    /* =========================================
+       FINAL CTA
+    ========================================= */
+    .final-cta { background: var(--navy); padding: 120px 0; text-align: center; position: relative; overflow: hidden; }
+    .final-cta::before {
+      content: ''; position: absolute; inset: 0;
+      background: radial-gradient(ellipse at 50% 50%, rgba(79,70,229,0.35) 0%, transparent 65%);
+    }
+    .final-cta-inner { position: relative; z-index: 1; }
+    .final-cta h2 { color: white; max-width: 700px; margin: 0 auto 20px; }
+    .final-cta p { color: rgba(255,255,255,0.55); font-size: 1.1rem; max-width: 500px; margin: 0 auto 40px; }
+    .final-cta-btns { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; margin-bottom: 36px; }
+    .urgency-row { display: flex; align-items: center; justify-content: center; gap: 10px; }
+    .urgency-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(239, 68, 68, 0.15); color: #fca5a5;
+      border: 1px solid rgba(239, 68, 68, 0.25);
+      padding: 8px 18px; border-radius: 100px; font-size: 14px; font-weight: 700;
+    }
+    .fire { animation: flicker 1.5s ease-in-out infinite; }
+    @keyframes flicker {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.7; transform: scale(1.1); }
+    }
+
+    /* =========================================
+       FOOTER
+    ========================================= */
+    .footer { background: #07090f; padding: 72px 0 32px; }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px; margin-bottom: 48px; }
+    .footer-brand-desc { font-size: 13.5px; color: rgba(255,255,255,0.35); margin-top: 16px; max-width: 260px; line-height: 1.75; }
+    .footer-col h4 { color: white; font-size: 13px; font-weight: 800; margin-bottom: 20px; text-transform: uppercase; letter-spacing: 0.06em; }
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+    .footer-col ul li a { color: rgba(255,255,255,0.38); text-decoration: none; font-size: 14px; transition: color 0.2s; }
+    .footer-col ul li a:hover { color: rgba(255,255,255,0.8); }
+    .footer-bottom { display: flex; align-items: center; justify-content: space-between; padding-top: 28px; border-top: 1px solid rgba(255,255,255,0.06); }
+    .footer-copy { font-size: 13px; color: rgba(255,255,255,0.25); }
+    .footer-social { display: flex; gap: 10px; }
+    .social-btn {
+      width: 36px; height: 36px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.1);
+      background: rgba(255,255,255,0.05); color: rgba(255,255,255,0.4); font-size: 16px;
+      display: flex; align-items: center; justify-content: center;
+      text-decoration: none; transition: all 0.2s;
+    }
+    .social-btn:hover { background: var(--primary); border-color: var(--primary); color: white; }
+
+    /* =========================================
+       MOBILE STICKY CTA
+    ========================================= */
+    .mobile-sticky {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 998;
+      background: white; border-top: 1px solid rgba(0,0,0,0.1);
+      padding: 14px 20px; display: none; align-items: center; justify-content: space-between;
+      box-shadow: 0 -4px 24px rgba(0,0,0,0.12);
+    }
+    .ms-info strong { display: block; font-size: 17px; font-weight: 800; color: var(--primary); letter-spacing: -0.02em; }
+    .ms-info span { font-size: 11px; color: var(--muted); font-weight: 500; }
+    .ms-btn {
+      background: var(--gradient); color: white; padding: 12px 22px;
+      border-radius: 12px; font-size: 14px; font-weight: 800;
+      text-decoration: none; white-space: nowrap;
+      box-shadow: 0 4px 16px rgba(79,70,229,0.4);
+    }
+
+    /* =========================================
+       ANIMATIONS
+    ========================================= */
+    .fade-up {
+      opacity: 0; transform: translateY(36px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .fade-up.in-view { opacity: 1; transform: translateY(0); }
+    .delay-100 { transition-delay: 0.1s; }
+    .delay-200 { transition-delay: 0.2s; }
+    .delay-300 { transition-delay: 0.3s; }
+    .delay-400 { transition-delay: 0.4s; }
+    .delay-500 { transition-delay: 0.5s; }
+
+    /* =========================================
+       RESPONSIVE
+    ========================================= */
+    @media (max-width: 1024px) {
+      .hero-content { grid-template-columns: 1fr; }
+      .hero-visual { display: none; }
+      .why-grid { grid-template-columns: 1fr; gap: 40px; }
+      .outcomes-grid { grid-template-columns: repeat(2, 1fr); }
+      .who-grid { grid-template-columns: repeat(2, 1fr); }
+      .learn-grid { grid-template-columns: repeat(2, 1fr); }
+      .faculty-grid { grid-template-columns: repeat(2, 1fr); }
+      .bonus-grid { grid-template-columns: repeat(2, 1fr); }
+      .pricing-grid { grid-template-columns: 1fr; }
+      .faq-layout { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .stats-grid { grid-template-columns: repeat(3, 1fr); }
+      .features-grid { grid-template-columns: repeat(2, 1fr); }
+      .module-columns { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 768px) {
+      h1 { font-size: 2.4rem; }
+      h2 { font-size: 1.75rem; }
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      .hero-ctas { flex-direction: column; }
+      .trust-grid { grid-template-columns: 1fr 1fr; }
+      .outcomes-grid { grid-template-columns: 1fr; }
+      .who-grid { grid-template-columns: 1fr 1fr; }
+      .learn-grid { grid-template-columns: 1fr; }
+      .faculty-grid { grid-template-columns: 1fr; }
+      .bonus-grid { grid-template-columns: 1fr; }
+      .features-grid { grid-template-columns: repeat(2, 1fr); }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .stat-item { border-right: none; border-bottom: 1px solid rgba(0,0,0,0.07); }
+      .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+      .footer-bottom { flex-direction: column; gap: 16px; text-align: center; }
+      .mobile-sticky { display: flex; }
+      body { padding-bottom: 80px; }
+      .testimonial-card { flex: 0 0 calc(100% - 8px); }
+      .month-tags { display: none; }
+      .section { padding: 72px 0; }
+      .pricing-card { padding: 28px; }
+      .comparison-table thead th { padding: 14px 12px; font-size: 13px; }
+      .comparison-table tbody td { padding: 12px 12px; font-size: 13px; }
+      .who-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 480px) {
+      .trust-grid { grid-template-columns: 1fr; }
+      .stats-grid { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ============================================================
+     NAVBAR
+============================================================ -->
+<nav class="nav" id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+      <div class="nav-logo-icon">LLS</div>
+      <span class="nav-logo-text">Lawctopus Law School</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#curriculum">Curriculum</a></li>
+      <li><a href="#faculty">Faculty</a></li>
+      <li><a href="#outcomes">Outcomes</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <div style="display:flex;align-items:center;gap:12px;">
+      <a href="#pricing" class="nav-enroll">Enroll Now ↗</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-menu-close" id="mobileClose">✕</button>
+  <a href="#curriculum" onclick="closeMobile()">Curriculum</a>
+  <a href="#faculty" onclick="closeMobile()">Faculty</a>
+  <a href="#outcomes" onclick="closeMobile()">Outcomes</a>
+  <a href="#pricing" onclick="closeMobile()">Pricing</a>
+  <a href="#faq" onclick="closeMobile()">FAQ</a>
+  <a href="#pricing" class="btn btn-primary" style="margin-top:16px;justify-content:center;" onclick="closeMobile()">Enroll Now — ₹24,999</a>
+</div>
+
+<!-- ============================================================
+     HERO
+============================================================ -->
+<section class="hero" id="hero">
+  <div class="hero-bg-grid"></div>
+  <div class="hero-glow-1"></div>
+  <div class="hero-glow-2"></div>
+  <div class="hero-glow-3"></div>
+
+  <div class="hero-content">
+    <!-- Left -->
+    <div class="hero-left">
+      <div class="hero-badge">
+        <span class="badge-pulse"></span>
+        Enrollment Open · Batch starts July 1, 2026
+      </div>
+      <h1 class="hero-title">
+        Master Contract Drafting.<br>
+        Build a Freelance<br>
+        <span class="gradient-text">Legal Career.</span>
+      </h1>
+      <p class="hero-subtitle">
+        India's most comprehensive 6-month live course. Draft 24+ high-demand agreements, get mentored by India's top lawyers, and start earning on Upwork, Fiverr & LinkedIn — in just 6 months.
+      </p>
+      <div class="hero-ctas">
+        <a href="#pricing" class="btn btn-primary btn-lg">
+          Enroll Now — ₹24,999
+          <span>→</span>
+        </a>
+        <a href="#curriculum" class="btn btn-ghost btn-lg">
+          View Curriculum
+        </a>
+      </div>
+      <div class="trust-grid">
+        <div class="trust-item">
+          <span class="trust-emoji">👥</span>
+          <div>
+            <strong>20,000+ Students</strong>
+            <span>Trained across India</span>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-emoji">⭐</span>
+          <div>
+            <strong>93.2/100 Rating</strong>
+            <span>From 1,000+ reviews</span>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-emoji">🛡️</span>
+          <div>
+            <strong>100% Money-Back</strong>
+            <span>No questions asked</span>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-emoji">♾️</span>
+          <div>
+            <strong>Lifetime Access</strong>
+            <span>All lectures & resources</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Visual -->
+    <div class="hero-visual">
+      <div class="hero-card">
+        <div class="hc-row">
+          <span class="hc-title">📜 Your 6-Month Roadmap</span>
+          <span class="hc-pill">LIVE COURSE</span>
+        </div>
+        <div class="hc-stats-row">
+          <div class="hc-stat">
+            <div class="hc-stat-val">55</div>
+            <div class="hc-stat-key">Live Sessions</div>
+          </div>
+          <div class="hc-stat">
+            <div class="hc-stat-val">24+</div>
+            <div class="hc-stat-key">Agreements Drafted</div>
+          </div>
+          <div class="hc-stat">
+            <div class="hc-stat-val">17</div>
+            <div class="hc-stat-key">Assignments</div>
+          </div>
+          <div class="hc-stat">
+            <div class="hc-stat-val">800+</div>
+            <div class="hc-stat-key">Pages Reading Material</div>
+          </div>
+        </div>
+        <div class="hc-divider"></div>
+        <div class="hc-list">
+          <div class="hc-item"><span class="hc-dot">✓</span> Real Estate, IP & Corporate Contracts</div>
+          <div class="hc-item"><span class="hc-dot">✓</span> International Agreements & e-Contracts</div>
+          <div class="hc-item"><span class="hc-dot">✓</span> Freelancing on Upwork & Fiverr</div>
+          <div class="hc-item"><span class="hc-dot">✓</span> AI for Legal Work (Indian Kanoon)</div>
+          <div class="hc-item"><span class="hc-dot">✓</span> CV, LinkedIn & Networking Sessions</div>
+        </div>
+      </div>
+
+      <!-- Floating Cards -->
+      <div class="float-card-1">
+        <div class="fc-icon amber">🏆</div>
+        <div>
+          <div class="fc-label">Save 4 Years</div>
+          <div class="fc-sub">Of legal career learning</div>
+        </div>
+      </div>
+      <div class="float-card-2">
+        <div class="fc-icon green">📈</div>
+        <div>
+          <div class="fc-label">Start Earning</div>
+          <div class="fc-sub">As a legal freelancer</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     STATS BAR
+============================================================ -->
+<div class="stats-bar">
+  <div class="stats-grid">
+    <div class="stat-item fade-up">
+      <div class="stat-num" data-count="20000">0</div>
+      <div class="stat-lbl">Students Trained</div>
+    </div>
+    <div class="stat-item fade-up delay-100">
+      <div class="stat-num">93.2<span style="font-size:1.2rem;">/100</span></div>
+      <div class="stat-lbl">Average Rating</div>
+    </div>
+    <div class="stat-item fade-up delay-200">
+      <div class="stat-num">55</div>
+      <div class="stat-lbl">Live Sessions</div>
+    </div>
+    <div class="stat-item fade-up delay-300">
+      <div class="stat-num">24<span style="font-size:1.2rem;">+</span></div>
+      <div class="stat-lbl">Agreements Drafted</div>
+    </div>
+    <div class="stat-item fade-up delay-400">
+      <div class="stat-num">800<span style="font-size:1.2rem;">+</span></div>
+      <div class="stat-lbl">Pages of Resources</div>
+    </div>
+    <div class="stat-item fade-up delay-500">
+      <div class="stat-num">6</div>
+      <div class="stat-lbl">Months Duration</div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================
+     TRUSTED BY
+============================================================ -->
+<section class="trusted-section section-sm">
+  <div class="container">
+    <div style="text-align:center;">
+      <p style="font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:0.1em;font-weight:700;margin-bottom:24px;">Our faculty come from India's most respected institutions</p>
+      <div class="trusted-logos">
+        <div class="trusted-logo">NUJS Kolkata</div>
+        <div class="trusted-logo">NLSIU Bengaluru</div>
+        <div class="trusted-logo">Symbiosis Law, Pune</div>
+        <div class="trusted-logo">University of Cambridge</div>
+        <div class="trusted-logo">Khaitan & Co.</div>
+        <div class="trusted-logo">Trilegal</div>
+        <div class="trusted-logo">Shardul Amarchand</div>
+        <div class="trusted-logo">Walker Morris LLP</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     WHY THIS COURSE
+============================================================ -->
+<section class="why-section section" id="outcomes">
+  <div class="container">
+    <div class="why-grid">
+      <div class="why-left fade-up">
+        <span class="section-label">The Problem</span>
+        <h2 class="section-title">Why lawyers struggle to earn more</h2>
+        <p>Most law graduates spend 4–5 years learning contract drafting through trial and error. There's no structured path to becoming a skilled, earning professional quickly.</p>
+        <div class="problem-list">
+          <div class="problem-item">
+            <span class="problem-icon">😟</span>
+            <div>
+              <h4>No practical drafting skills</h4>
+              <p>Law schools teach theory — not how to actually draft a shareholders' agreement or NDA from scratch.</p>
+            </div>
+          </div>
+          <div class="problem-item">
+            <span class="problem-icon">⏳</span>
+            <div>
+              <h4>Years wasted in junior roles</h4>
+              <p>Junior lawyers spend years doing grunt work before they get to draft high-value contracts independently.</p>
+            </div>
+          </div>
+          <div class="problem-item">
+            <span class="problem-icon">💸</span>
+            <div>
+              <h4>Missing the freelance opportunity</h4>
+              <p>Thousands of companies need contract drafting help on Upwork — but most lawyers don't know how to position themselves.</p>
+            </div>
+          </div>
+        </div>
+        <div class="solution-card">
+          <h4>🚀 The Course That Changes Everything</h4>
+          <p>This 6-month expert-level program compresses 4–5 years of legal career learning into structured live sessions, real assignments with personal feedback, and dedicated freelancing training. By the end, you won't just know contracts — you'll be earning from them.</p>
+        </div>
+      </div>
+      <div class="why-right fade-up delay-200">
+        <div class="why-main-card">
+          <div class="wmcard-header">
+            <div class="wmcard-icon">⚖️</div>
+            <div>
+              <h3>Your Skills After This Course</h3>
+              <p>Compared to an average law graduate</p>
+            </div>
+          </div>
+          <div class="wmcard-skills">
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Contract Drafting Expertise</span><strong>Expert</strong></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" style="width:92%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Freelancing Readiness</span><strong>Job-Ready</strong></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" style="width:88%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Negotiation Skills</span><strong>Advanced</strong></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" style="width:82%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>International Contracts</span><strong>Proficient</strong></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" style="width:78%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>AI in Legal Work</span><strong>Enabled</strong></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" style="width:85%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     COURSE OUTCOMES
+============================================================ -->
+<section class="outcomes-section section">
+  <div class="container">
+    <div class="section-header center fade-up">
+      <span class="section-label">Course Outcomes</span>
+      <h2 class="section-title">What you'll be able to do</h2>
+      <p class="section-desc">Concrete, measurable skills you'll walk away with after completing this course.</p>
+    </div>
+    <div class="outcomes-grid">
+      <div class="outcome-card fade-up delay-100">
+        <div class="outcome-icon">📝</div>
+        <h3>Draft 24+ Complex Agreements</h3>
+        <p>From NDAs and Sale Deeds to Shareholders Agreements and Joint Venture Agreements — you'll draft real contracts from scratch.</p>
+      </div>
+      <div class="outcome-card fade-up delay-200">
+        <div class="outcome-icon">💼</div>
+        <h3>Launch as a Legal Freelancer</h3>
+        <p>Build a winning Upwork profile, write proposals that land clients, and handle your first project with expert support.</p>
+      </div>
+      <div class="outcome-card fade-up delay-300">
+        <div class="outcome-icon">🌐</div>
+        <h3>Master International Contracts</h3>
+        <p>Learn governing law, dispute resolution, and arbitration clauses in international agreements to serve global clients.</p>
+      </div>
+      <div class="outcome-card fade-up delay-100">
+        <div class="outcome-icon">🤝</div>
+        <h3>Negotiate Like a Pro</h3>
+        <p>From salary negotiations to M&A transactions — master the mindset, techniques, and skills of an expert negotiator.</p>
+      </div>
+      <div class="outcome-card fade-up delay-200">
+        <div class="outcome-icon">🤖</div>
+        <h3>Use AI in Legal Work</h3>
+        <p>Get trained in AI-powered legal tools including Indian Kanoon's Prism — research faster, draft smarter, stay ahead.</p>
+      </div>
+      <div class="outcome-card fade-up delay-300">
+        <div class="outcome-icon">🎓</div>
+        <h3>Build a Career-Ready Portfolio</h3>
+        <p>Graduate with 10 fine-tuned contract drafts, a polished LinkedIn profile, CV, and a live Upwork portfolio.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     WHO SHOULD JOIN
+============================================================ -->
+<section class="who-section section">
+  <div class="container">
+    <div class="section-header center fade-up">
+      <span class="section-label">Who Is This For</span>
+      <h2 class="section-title">Built for anyone serious about legal careers</h2>
+      <p class="section-desc">Whether you're just starting or looking to upskill — this course meets you where you are.</p>
+    </div>
+    <div class="who-grid">
+      <div class="who-card fade-up delay-100">
+        <span class="who-emoji">🎓</span>
+        <h3>Law Students</h3>
+        <p>Ace your first law firm internship with real drafting skills that senior lawyers take years to develop.</p>
+      </div>
+      <div class="who-card fade-up delay-200">
+        <span class="who-emoji">⚖️</span>
+        <h3>Young Lawyers</h3>
+        <p>0–4 years of experience? Start earning additional income through contract drafting freelance projects.</p>
+      </div>
+      <div class="who-card fade-up delay-300">
+        <span class="who-emoji">💻</span>
+        <h3>Freelancing Enthusiasts</h3>
+        <p>Learn how to position yourself on Upwork, Fiverr, and LinkedIn and build a steady pipeline of legal clients.</p>
+      </div>
+      <div class="who-card fade-up delay-400">
+        <span class="who-emoji">🏢</span>
+        <h3>CAs & Business Professionals</h3>
+        <p>Understand the contracts you sign and negotiate every day — and add significant value in your current role.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     WHAT YOU'LL LEARN
+============================================================ -->
+<section class="learn-section section">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-label">What You'll Learn</span>
+      <h2 class="section-title">A complete legal skills curriculum</h2>
+      <p class="section-desc">Every topic is taught live, with readings, recordings, and personal feedback on your drafts.</p>
+    </div>
+    <div class="learn-grid">
+      <div class="learn-item fade-up delay-100">
+        <div class="learn-num">01</div>
+        <div>
+          <h4>Essential Contract Clauses</h4>
+          <p>Indemnity, Force Majeure, Termination, IP clauses, and every boilerplate you'll ever need.</p>
+        </div>
+      </div>
+      <div class="learn-item fade-up delay-200">
+        <div class="learn-num">02</div>
+        <div>
+          <h4>Real Estate Agreements</h4>
+          <p>Sale Deeds, Leave & License, Power of Attorney, and Franchisee Agreements.</p>
+        </div>
+      </div>
+      <div class="learn-item fade-up delay-300">
+        <div class="learn-num">03</div>
+        <div>
+          <h4>IP & Technology Contracts</h4>
+          <p>Trademark/Copyright/Patent Licensing, SaaS Agreements, Website Terms & Privacy Policies.</p>
+        </div>
+      </div>
+      <div class="learn-item fade-up delay-100">
+        <div class="learn-num">04</div>
+        <div>
+          <h4>Corporate & Business Agreements</h4>
+          <p>Shareholders Agreements, JVAs, Share Purchase Agreements, Partnership Deeds.</p>
+        </div>
+      </div>
+      <div class="learn-item fade-up delay-200">
+        <div class="learn-num">05</div>
+        <div>
+          <h4>International Contracts</h4>
+          <p>Governing law, jurisdiction clauses, arbitration rules for cross-border agreements.</p>
+        </div>
+      </div>
+      <div class="learn-item fade-up delay-300">
+        <div class="learn-num">06</div>
+        <div>
+          <h4>Negotiation Mastery</h4>
+          <p>Commercial contract negotiation, salary talks, M&A deal strategy, and client negotiations.</p>
+        </div>
+      </div>
+      <div class="learn-item fade-up delay-100">
+        <div class="learn-num">07</div>
+        <div>
+          <h4>Freelancing on Upwork & Fiverr</h4>
+          <p>Profile building, winning proposals, pricing your work, and finding your first client.</p>
+        </div>
+      </div>
+      <div class="learn-item fade-up delay-200">
+        <div class="learn-num">08</div>
+        <div>
+          <h4>CV, LinkedIn & Career Branding</h4>
+          <p>Create a standout profile that gets noticed by law firms, recruiters and freelancing platforms.</p>
+        </div>
+      </div>
+      <div class="learn-item fade-up delay-300">
+        <div class="learn-num">09</div>
+        <div>
+          <h4>Execution Formalities</h4>
+          <p>Stamp duty, registration charges, witnesses, digital signatures — the complete execution process.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CURRICULUM
+============================================================ -->
+<section class="curriculum-section section" id="curriculum">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-label">Curriculum</span>
+      <h2 class="section-title">6 months. Structured for mastery.</h2>
+      <p class="section-desc">Each month builds on the last — from fundamentals to expert-level specialisation.</p>
+    </div>
+    <div class="curriculum-list">
+
+      <!-- Month 1 -->
+      <div class="month-card active fade-up" data-month>
+        <div class="month-header" onclick="toggleMonth(this)">
+          <div class="month-left">
+            <div class="month-badge">M1</div>
+            <div class="month-info">
+              <h3>Drafting Essential Clauses of a Contract</h3>
+              <p>Build the foundation — learn every clause that makes a contract bulletproof.</p>
+            </div>
+          </div>
+          <div class="month-right">
+            <div class="month-tags">
+              <span class="month-tag live">4 Live Sessions</span>
+              <span class="month-tag rec">25 Recorded</span>
+            </div>
+            <div class="month-chevron">⌄</div>
+          </div>
+        </div>
+        <div class="month-body open">
+          <div class="month-body-inner">
+            <div class="module-columns">
+              <div class="module-section">
+                <h5>Live Sessions</h5>
+                <div class="module-list">
+                  <div class="module-item"><span class="mod-check">✓</span>Skeleton of a contract & pre-contractual instruments</div>
+                  <div class="module-item"><span class="mod-check">✓</span>Substance and style of a contract</div>
+                  <div class="module-item"><span class="mod-check">✓</span>Drafting introductory clauses (Parties, Recitals, Definitions)</div>
+                  <div class="module-item"><span class="mod-check">✓</span>Operative & boilerplate clauses (Indemnity, Force Majeure, IP, Termination)</div>
+                  <div class="module-item"><span class="mod-check">✓</span>Networking Skills Session 1</div>
+                </div>
+              </div>
+              <div class="module-section">
+                <h5>Recorded Modules (25 lectures)</h5>
+                <div class="module-list">
+                  <div class="module-item"><span class="mod-check">✓</span>What is a contract; importance of written contracts</div>
+                  <div class="module-item"><span class="mod-check">✓</span>Essential features of a well-drafted contract</div>
+                  <div class="module-item"><span class="mod-check">✓</span>Pre-contractual instruments</div>
+                  <div class="module-item"><span class="mod-check">✓</span>Definition, identification, recitals, representation clauses</div>
+                  <div class="module-item"><span class="mod-check">✓</span>Governing law, IP, Dispute Resolution, Force Majeure</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Month 2 -->
+      <div class="month-card fade-up delay-100" data-month>
+        <div class="month-header" onclick="toggleMonth(this)">
+          <div class="month-left">
+            <div class="month-badge">M2</div>
+            <div class="month-info">
+              <h3>Execution Formalities & Negotiation Skills</h3>
+              <p>Learn how to execute contracts properly and negotiate with confidence.</p>
+            </div>
+          </div>
+          <div class="month-right">
+            <div class="month-tags">
+              <span class="month-tag live">4 Live Sessions</span>
+              <span class="month-tag rec">18 Recorded</span>
+            </div>
+            <div class="month-chevron">⌄</div>
+          </div>
+        </div>
+        <div class="month-body">
+          <div class="month-body-inner">
+            <div class="module-columns">
+              <div class="module-section">
+                <h5>Live Sessions</h5>
+                <div class="module-list">
+                  <div class="module-item"><span class="mod-check">✓</span>Execution Formalities — Stamp Duty, Registration, Signatures</div>
+                  <div class="module-item"><span class="mod-check">✓</span>Contract Lab — hands-on drafting practice</div>
+                  <div class="module-item"><span class="mod-check">✓</span>Negotiation Table Exercise (live simulation)</div>
+                  <div class="module-item"><span class="mod-check">✓</span>Oral Assignment Feedback Session</div>
+                </div>
+              </div>
+              <div class="module-section">
+                <h5>Recorded Modules (18 lectures)</h5>
+                <div class="module-list">
+                  <div class="module-item"><span class="mod-check">✓</span>Employment Agreement, Software Licensing, NDA drafting</div>
+                  <div class="module-item"><span class="mod-check">✓</span>Intro to negotiation & core concepts</div>
+                  <div class="module-item"><span class="mod-check">✓</span>Types, techniques & mindset of negotiation</div>
+                  <div class="module-item"><span class="mod-check">✓</span>Pre- and post-negotiation steps</div>
+                  <div class="module-item"><span class="mod-check">✓</span>Anatomy of Contracts (special series)</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Month 3 -->
+      <div class="month-card fade-up delay-200" data-month>
+        <div class="month-header" onclick="toggleMonth(this)">
+          <div class="month-left">
+            <div class="month-badge">M3</div>
+            <div class="month-info">
+              <h3>International Agreements & Advanced Negotiation</h3>
+              <p>Go global — draft international contracts and negotiate at an expert level.</p>
+            </div>
+          </div>
+          <div class="month-right">
+            <div class="month-tags">
+              <span class="month-tag live">8 Live Sessions</span>
+              <span class="month-tag rec">15 Recorded</span>
+            </div>
+            <div class="month-chevron">⌄</div>
+          </div>
+        </div>
+        <div class="month-body">
+          <div class="month-body-inner">
+            <div class="module-columns">
+              <div class="module-section">
+                <h5>Live Sessions</h5>
+                <div class="module-list">
+                  <div class="module-item"><span class="mod-check">✓</span>International contracts and e-contracts</div>
+                  <div class="module-item"><span class="mod-check">✓</span>How to draft an Employment Agreement</div>
+                  <div class="module-item"><span class="mod-check">✓</span>How to draft a Non-Disclosure Agreement</div>
+                  <div class="module-item"><span class="mod-check">✓</span>How to draft a Software Licensing Agreement</div>
+                  <div class="module-item"><span class="mod-check">✓</span>2 Sessions on Negotiation Skills by Tanuj Kalia</div>
+                  <div class="module-item"><span class="mod-check">✓</span>Networking Skills 2 + Freelancing Session 1</div>
+                </div>
+              </div>
+              <div class="module-section">
+                <h5>Key Topics Covered</h5>
+                <div class="module-list">
+                  <div class="module-item"><span class="mod-check">✓</span>Intro to international commercial contracts (Parts I & II)</div>
+                  <div class="module-item"><span class="mod-check">✓</span>Governing law, jurisdiction & dispute resolution</div>
+                  <div class="module-item"><span class="mod-check">✓</span>Loan Agreements (drafting & alternate methods)</div>
+                  <div class="module-item"><span class="mod-check">✓</span>Mindset of an effective negotiator</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Month 4 -->
+      <div class="month-card fade-up delay-300" data-month>
+        <div class="month-header" onclick="toggleMonth(this)">
+          <div class="month-left">
+            <div class="month-badge">M4</div>
+            <div class="month-info">
+              <h3>IP, Technology Agreements & Website Terms</h3>
+              <p>Master the contracts powering India's tech and startup economy.</p>
+            </div>
+          </div>
+          <div class="month-right">
+            <div class="month-tags">
+              <span class="month-tag live">8 Live Sessions</span>
+              <span class="month-tag rec">13 Recorded</span>
+            </div>
+            <div class="month-chevron">⌄</div>
+          </div>
+        </div>
+        <div class="month-body">
+          <div class="month-body-inner">
+            <div class="module-columns">
+              <div class="module-section">
+                <h5>Live Sessions</h5>
+                <div class="module-list">
+                  <div class="module-item"><span class="mod-check">✓</span>Copyright & Patent Licensing Agreements</div>
+                  <div class="module-item"><span class="mod-check">✓</span>Trademark Licensing & Assignment Agreements</div>
+                  <div class="module-item"><span class="mod-check">✓</span>SaaS Agreement drafting</div>
+                  <div class="module-item"><span class="mod-check">✓</span>Website Terms & Conditions (2 types)</div>
+                  <div class="module-item"><span class="mod-check">✓</span>Return & Refund Policy + Privacy Policy</div>
+                  <div class="module-item"><span class="mod-check">✓</span>Networking Skills 3 + Freelancing Session 2</div>
+                </div>
+              </div>
+              <div class="module-section">
+                <h5>Agreements You'll Draft</h5>
+                <div class="module-list">
+                  <div class="module-item"><span class="mod-check">✓</span>Trademark Licensing & Assignment Agreement</div>
+                  <div class="module-item"><span class="mod-check">✓</span>Patent & Copyright Licensing Agreements</div>
+                  <div class="module-item"><span class="mod-check">✓</span>JV Intellectual Property Agreement</div>
+                  <div class="module-item"><span class="mod-check">✓</span>E-commerce Terms of Use, Privacy Policy & Refund Policy</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Month 5 -->
+      <div class="month-card fade-up delay-400" data-month>
+        <div class="month-header" onclick="toggleMonth(this)">
+          <div class="month-left">
+            <div class="month-badge">M5</div>
+            <div class="month-info">
+              <h3>Real Estate Agreements</h3>
+              <p>One of the highest-demand areas for contract drafting in India.</p>
+            </div>
+          </div>
+          <div class="month-right">
+            <div class="month-tags">
+              <span class="month-tag live">6 Live Sessions</span>
+              <span class="month-tag rec">4 Recorded</span>
+            </div>
+            <div class="month-chevron">⌄</div>
+          </div>
+        </div>
+        <div class="month-body">
+          <div class="month-body-inner">
+            <div class="module-columns">
+              <div class="module-section">
+                <h5>Live Sessions</h5>
+                <div class="module-list">
+                  <div class="module-item"><span class="mod-check">✓</span>How to draft a Sale Deed</div>
+                  <div class="module-item"><span class="mod-check">✓</span>How to draft a Power of Attorney</div>
+                  <div class="module-item"><span class="mod-check">✓</span>How to draft a Franchisee Agreement</div>
+                  <div class="module-item"><span class="mod-check">✓</span>How to draft a Leave and License Agreement</div>
+                  <div class="module-item"><span class="mod-check">✓</span>Networking Skills 4 + Freelancing Session 3</div>
+                </div>
+              </div>
+              <div class="module-section">
+                <h5>Reading Drafts Provided</h5>
+                <div class="module-list">
+                  <div class="module-item"><span class="mod-check">✓</span>Draft Sale Deed</div>
+                  <div class="module-item"><span class="mod-check">✓</span>Draft Leave and License Agreement</div>
+                  <div class="module-item"><span class="mod-check">✓</span>Draft Power of Attorney</div>
+                  <div class="module-item"><span class="mod-check">✓</span>Draft Franchisee Agreement</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Month 6 -->
+      <div class="month-card fade-up delay-500" data-month>
+        <div class="month-header" onclick="toggleMonth(this)">
+          <div class="month-left">
+            <div class="month-badge">M6</div>
+            <div class="month-info">
+              <h3>Business & Commercial Agreements</h3>
+              <p>The most complex and highest-paying contracts — you'll graduate as an expert.</p>
+            </div>
+          </div>
+          <div class="month-right">
+            <div class="month-tags">
+              <span class="month-tag live">6 Live Sessions</span>
+              <span class="month-tag rec">8 Recorded</span>
+            </div>
+            <div class="month-chevron">⌄</div>
+          </div>
+        </div>
+        <div class="month-body">
+          <div class="month-body-inner">
+            <div class="module-columns">
+              <div class="module-section">
+                <h5>Live Sessions</h5>
+                <div class="module-list">
+                  <div class="module-item"><span class="mod-check">✓</span>How to draft a Shareholders Agreement</div>
+                  <div class="module-item"><span class="mod-check">✓</span>Share Purchase & Share Subscription Agreements</div>
+                  <div class="module-item"><span class="mod-check">✓</span>How to draft a Partnership Agreement</div>
+                  <div class="module-item"><span class="mod-check">✓</span>How to draft a Joint Venture Agreement</div>
+                </div>
+              </div>
+              <div class="module-section">
+                <h5>Also Covered</h5>
+                <div class="module-list">
+                  <div class="module-item"><span class="mod-check">✓</span>Sports Sponsorship Agreement</div>
+                  <div class="module-item"><span class="mod-check">✓</span>Business Transfer Agreement</div>
+                  <div class="module-item"><span class="mod-check">✓</span>Advanced freelancing strategy wrap-up</div>
+                  <div class="module-item"><span class="mod-check">✓</span>Career coaching & portfolio review</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FACULTY
+============================================================ -->
+<section class="faculty-section section" id="faculty">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-label">Your Mentors</span>
+      <h2 class="section-title">Taught by lawyers at the top of their field</h2>
+      <p class="section-desc">Each faculty member brings real-world experience from India's premier law firms and courts.</p>
+    </div>
+    <div class="faculty-grid">
+      <div class="faculty-card fade-up delay-100">
+        <div class="faculty-avatar">⚖️</div>
+        <div class="faculty-name">Shashank Sardesai</div>
+        <div class="faculty-role">Independent Litigator & Company Secretary</div>
+        <p class="faculty-bio">Graduated from University of Pune (2018). Co-founder of EverTrust Legal. Previously at Wadia Ghandy & Co., HSA Advocates, and Khaitan Legal Associates. Holds diplomas in International Business Laws and Cyber Laws.</p>
+        <div class="faculty-tags">
+          <span class="faculty-tag">Corporate</span>
+          <span class="faculty-tag">Real Estate</span>
+          <span class="faculty-tag">NDA</span>
+        </div>
+      </div>
+      <div class="faculty-card fade-up delay-200">
+        <div class="faculty-avatar">🏛️</div>
+        <div class="faculty-name">Akanksha Mishra</div>
+        <div class="faculty-role">Head, Lawctopus Law School · 96.5/100 Rating</div>
+        <p class="faculty-bio">Gold medalist LLM from Nagpur University. Independent litigator at Bombay High Court. Has been corporate counsel for BHEL, MyCaptain, Mastersoft ERP. Taught 1,500+ learners with 96.5/100 rating.</p>
+        <div class="faculty-tags">
+          <span class="faculty-tag">Litigation</span>
+          <span class="faculty-tag">Corporate Counsel</span>
+          <span class="faculty-tag">Startups</span>
+        </div>
+      </div>
+      <div class="faculty-card fade-up delay-300">
+        <div class="faculty-avatar">🇬🇧</div>
+        <div class="faculty-name">Pranjal Doshi</div>
+        <div class="faculty-role">Associate, Walker Morris LLP, UK</div>
+        <p class="faculty-bio">HNLU 2018. Postgrad from University of Cambridge. Previously at Trilegal and Khaitan & Co. Specialises in M&A, private equity, share purchase agreements, and shareholders' agreements.</p>
+        <div class="faculty-tags">
+          <span class="faculty-tag">M&A</span>
+          <span class="faculty-tag">Cambridge</span>
+          <span class="faculty-tag">Private Equity</span>
+        </div>
+      </div>
+      <div class="faculty-card fade-up delay-100">
+        <div class="faculty-avatar">📺</div>
+        <div class="faculty-name">Arunima Jha</div>
+        <div class="faculty-role">Head Legal Counsel, Omnicom Media Group</div>
+        <p class="faculty-bio">10+ years experience. Previously Legal Counsel at BookMyShow and K Raheja Corp. LLM in Business & Corporate Law from Mumbai University. Expert in privacy law, media law, and data security.</p>
+        <div class="faculty-tags">
+          <span class="faculty-tag">Media Law</span>
+          <span class="faculty-tag">Privacy Law</span>
+          <span class="faculty-tag">IPO</span>
+        </div>
+      </div>
+      <div class="faculty-card fade-up delay-200">
+        <div class="faculty-avatar">📖</div>
+        <div class="faculty-name">Bhumesh Verma</div>
+        <div class="faculty-role">Managing Partner, Corp Comm Legal</div>
+        <p class="faculty-bio">25+ years as a corporate lawyer. Ex-partner at Khaitan & Co. and Paras Kuhad & Associates. Author of 'Practical Guide to Drafting Commercial Contracts' (OakBridge). Delivers recorded lectures.</p>
+        <div class="faculty-tags">
+          <span class="faculty-tag">25+ Years</span>
+          <span class="faculty-tag">Author</span>
+          <span class="faculty-tag">Khaitan & Co.</span>
+        </div>
+      </div>
+      <div class="faculty-card fade-up delay-300">
+        <div class="faculty-avatar">🚀</div>
+        <div class="faculty-name">Tanuj Kalia</div>
+        <div class="faculty-role">Founding CEO, Lawctopus · TEDx Speaker</div>
+        <p class="faculty-bio">NUJS Kolkata 2013. Author of 'Law as a Career' (LexisNexis). Winner of Business World Legal 40 Under 40. Has negotiated deals from ₹10L to ₹10Cr. ICF-certified coach in training.</p>
+        <div class="faculty-tags">
+          <span class="faculty-tag">TEDx</span>
+          <span class="faculty-tag">Author</span>
+          <span class="faculty-tag">Negotiation</span>
+        </div>
+      </div>
+    </div>
+    <div class="faculty-see-all fade-up">
+      <p style="color:var(--muted);font-size:14px;">+ 5 more expert faculty including Anup Menon (Top-Rated Upwork Freelancer), Gourav Mohanty (Shardul Amarchand), H.B. Keshava (IPR Expert), and more</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     TESTIMONIALS
+============================================================ -->
+<section class="testimonials-section section">
+  <div class="container">
+    <div class="section-header center fade-up">
+      <span class="section-label">Student Stories</span>
+      <h2 class="section-title">What our learners say</h2>
+      <p class="section-desc">1,000+ verified reviews. Average rating: 93.2/100.</p>
+    </div>
+    <div class="testimonials-wrapper fade-up delay-200">
+      <div class="testimonials-track" id="testimonialsTrack">
+        <div class="testimonial-card">
+          <div class="t-stars">★★★★★</div>
+          <p class="t-quote">"I was a 3rd-year law student with zero drafting experience. After Month 2, I drafted an NDA for a startup that paid me ₹8,000. By Month 5, I was getting regular Upwork contracts. This course genuinely changed my trajectory."</p>
+          <div class="t-author">
+            <div class="t-avatar">👩</div>
+            <div>
+              <div class="t-name">Priya Sharma</div>
+              <div class="t-role">3rd Year, NLU Delhi · Now Upwork Freelancer</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="t-stars">★★★★★</div>
+          <p class="t-quote">"As a junior associate at a boutique firm, I always felt intimidated by complex contracts. After this course, I can independently review Shareholders Agreements and JVAs. My senior partners have noticed the difference."</p>
+          <div class="t-author">
+            <div class="t-avatar">👨</div>
+            <div>
+              <div class="t-name">Arjun Mehta</div>
+              <div class="t-role">Associate Lawyer · Delhi</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="t-stars">★★★★★</div>
+          <p class="t-quote">"The freelancing module is worth the entire fee. Anup Menon walked us through his Upwork profile and showed us exactly how he gets clients. I landed my first project within 3 weeks of finishing the module."</p>
+          <div class="t-author">
+            <div class="t-avatar">👩</div>
+            <div>
+              <div class="t-name">Sneha Kulkarni</div>
+              <div class="t-role">LLM Graduate · Pune</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="t-stars">★★★★★</div>
+          <p class="t-quote">"The personal feedback on assignments is unreal. Faculty actually read your drafts and give detailed, clause-by-clause feedback. I've improved more in 6 months than in 2 years of practice."</p>
+          <div class="t-author">
+            <div class="t-avatar">👨</div>
+            <div>
+              <div class="t-name">Rohan Iyer</div>
+              <div class="t-role">2-Year Advocate · Bombay High Court</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="t-stars">★★★★★</div>
+          <p class="t-quote">"I'm a CA, not a lawyer. This course taught me to read and negotiate the contracts I sign daily. I saved my firm from a bad vendor agreement last month using skills I learned here. Best investment of my career."</p>
+          <div class="t-author">
+            <div class="t-avatar">👩</div>
+            <div>
+              <div class="t-name">Neha Agarwal</div>
+              <div class="t-role">Chartered Accountant · Mumbai</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="t-stars">★★★★★</div>
+          <p class="t-quote">"Pranjal's sessions on M&A agreements were mind-blowing. He has Cambridge and Trilegal experience and teaches like you're his junior. The AI sessions with Indian Kanoon's Prism were a bonus I didn't expect — incredible."</p>
+          <div class="t-author">
+            <div class="t-avatar">👨</div>
+            <div>
+              <div class="t-name">Karan Bhatia</div>
+              <div class="t-role">Final Year Student · NLSIU Bengaluru</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-controls fade-up delay-300">
+      <div class="carousel-arrows">
+        <button class="carousel-arrow" id="prevBtn">‹</button>
+        <button class="carousel-arrow" id="nextBtn">›</button>
+      </div>
+      <button class="carousel-dot active" data-dot="0"></button>
+      <button class="carousel-dot" data-dot="1"></button>
+      <button class="carousel-dot" data-dot="2"></button>
+      <button class="carousel-dot" data-dot="3"></button>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     COMPARISON TABLE
+============================================================ -->
+<section class="comparison-section section">
+  <div class="container">
+    <div class="section-header center fade-up">
+      <span class="section-label">Comparison</span>
+      <h2 class="section-title">How we compare</h2>
+      <p class="section-desc">See why the 6-month expert course delivers significantly more value.</p>
+    </div>
+    <div class="comparison-wrapper fade-up delay-200">
+      <table class="comparison-table">
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>2-Month Starter Course</th>
+            <th>6-Month Expert Course ⭐</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Duration</td><td>2 Months</td><td class="highlight">6 Months</td></tr>
+          <tr><td>Total Live Sessions</td><td>8 sessions</td><td class="highlight">55 sessions</td></tr>
+          <tr><td>Price</td><td>₹7,999</td><td class="highlight">₹24,999 (was ₹60,000)</td></tr>
+          <tr><td>Assignments + Personal Feedback</td><td>2 assignments</td><td class="highlight">17 assignments</td></tr>
+          <tr><td>Reading Material</td><td>202 pages</td><td class="highlight">800+ pages</td></tr>
+          <tr><td>Recorded Lectures</td><td>8 hrs 38 min</td><td class="highlight">32+ hours</td></tr>
+          <tr><td>Freelancing Career Sessions</td><td class="no">✗</td><td class="highlight yes">✓ 4 Sessions</td></tr>
+          <tr><td>Networking Sessions</td><td class="no">✗</td><td class="highlight yes">✓ 4 Sessions</td></tr>
+          <tr><td>AI Tools & Legal Tech Training</td><td class="no">✗</td><td class="highlight yes">✓ Indian Kanoon Prism</td></tr>
+          <tr><td>One-on-One Career Coaching</td><td class="no">✗</td><td class="highlight yes">✓ Every 2 months</td></tr>
+          <tr><td>Advanced Negotiation Module</td><td>Fundamentals only</td><td class="highlight">Expert-Level</td></tr>
+          <tr><td>Money-Back Guarantee</td><td class="yes">✓</td><td class="highlight yes">✓</td></tr>
+          <tr><td>Lifetime Access</td><td class="yes">✓</td><td class="highlight yes">✓</td></tr>
+          <tr><td>Goal</td><td>Learn basics of drafting</td><td class="highlight">Become an expert + start earning</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     COURSE FEATURES
+============================================================ -->
+<section class="features-section section">
+  <div class="container">
+    <div class="section-header center fade-up">
+      <span class="section-label">What's Included</span>
+      <h2 class="section-title">Everything you need to succeed</h2>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card fade-up delay-100">
+        <span class="feature-emoji">🎥</span>
+        <h3>55 Live Sessions</h3>
+        <p>Real-time learning with India's top lawyers. Ask questions, get answers.</p>
+      </div>
+      <div class="feature-card fade-up delay-200">
+        <span class="feature-emoji">📼</span>
+        <h3>Recorded Lectures</h3>
+        <p>32+ hours of expert recordings you can revisit anytime, forever.</p>
+      </div>
+      <div class="feature-card fade-up delay-300">
+        <span class="feature-emoji">✍️</span>
+        <h3>17 Assignments</h3>
+        <p>Draft real contracts and get personalised, clause-by-clause feedback.</p>
+      </div>
+      <div class="feature-card fade-up delay-400">
+        <span class="feature-emoji">📄</span>
+        <h3>800+ Page Materials</h3>
+        <p>Well-researched, practical reading modules covering all contract types.</p>
+      </div>
+      <div class="feature-card fade-up delay-100">
+        <span class="feature-emoji">🏆</span>
+        <h3>Dual Certificates</h3>
+        <p>Completion certificate + Merit certificate for top-performing learners.</p>
+      </div>
+      <div class="feature-card fade-up delay-200">
+        <span class="feature-emoji">♾️</span>
+        <h3>Lifetime Access</h3>
+        <p>All recordings, resources, and materials. Yours to keep forever.</p>
+      </div>
+      <div class="feature-card fade-up delay-300">
+        <span class="feature-emoji">💬</span>
+        <h3>Private Community</h3>
+        <p>WhatsApp groups for live internship, job, and freelancing opportunities.</p>
+      </div>
+      <div class="feature-card fade-up delay-400">
+        <span class="feature-emoji">🎤</span>
+        <h3>1-on-1 Coaching</h3>
+        <p>Bi-monthly personal career coaching session with faculty and founders.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     BONUS / AI SECTION
+============================================================ -->
+<section class="bonus-section section">
+  <div class="container">
+    <div class="section-header center fade-up">
+      <span class="section-label">Exclusive Bonuses</span>
+      <h2 class="section-title">The future of law is AI. We'll prepare you.</h2>
+      <p class="section-desc">Every learner gets access to a comprehensive AI training programme built in partnership with India's leading legal tech platforms.</p>
+    </div>
+    <div class="bonus-grid">
+      <div class="bonus-card fade-up delay-100">
+        <span class="bonus-emoji">🤖</span>
+        <h3>Live AI Sessions with Indian Kanoon & Jurisphere</h3>
+        <p>Regular 60–90 minute live sessions from India's most credible AI-driven legal platforms. Practical demonstrations of AI in real legal work.</p>
+        <div class="bonus-value-tag">✦ Included Free</div>
+      </div>
+      <div class="bonus-card fade-up delay-200">
+        <span class="bonus-emoji">🎬</span>
+        <h3>4-Hour AI for Lawyers Workshop</h3>
+        <p>AI for Legal Research, Argumentation, Contract Drafting, and Legal Ethics. Recorded by legal product developers at Indian Kanoon.</p>
+        <div class="bonus-value-tag">✦ Worth ₹3,000</div>
+      </div>
+      <div class="bonus-card fade-up delay-300">
+        <span class="bonus-emoji">🔑</span>
+        <h3>1-Month Free Access to Indian Kanoon Prism</h3>
+        <p>Practice AI-powered legal research and contract drafting on India's largest caselaw repository. Exclusive access for LLS learners.</p>
+        <div class="bonus-value-tag">✦ Worth ₹1,500</div>
+      </div>
+      <div class="bonus-card fade-up delay-100">
+        <span class="bonus-emoji">📘</span>
+        <h3>31-Page AI Prompts eBook for Lawyers</h3>
+        <p>A curated, subject-wise AI prompt library covering Contract Drafting, Legal Research, Litigation, IPR, and Legal Careers. Built exclusively for LLS learners.</p>
+        <div class="bonus-value-tag">✦ Exclusive Resource</div>
+      </div>
+      <div class="bonus-card fade-up delay-200">
+        <span class="bonus-emoji">🎯</span>
+        <h3>Upwork Opportunities Sharing</h3>
+        <p>Direct freelancing opportunities on Upwork shared via exclusive WhatsApp groups. Get your first project with faculty support and guidance.</p>
+        <div class="bonus-value-tag">✦ Priceless</div>
+      </div>
+      <div class="bonus-card fade-up delay-300">
+        <span class="bonus-emoji">👥</span>
+        <h3>LLS Alumni Network</h3>
+        <p>Lifetime access to the Lawctopus Law School alumni group — exclusive internship & job notifications, course discounts, and a powerful peer network.</p>
+        <div class="bonus-value-tag">✦ Lifetime Access</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     PRICING
+============================================================ -->
+<section class="pricing-section section" id="pricing">
+  <div class="container">
+    <div class="pricing-grid">
+      <div class="pricing-left fade-up">
+        <span class="section-label">Pricing</span>
+        <h2 class="section-title">An investment in your entire legal career</h2>
+        <p>One year from now, you could be drafting contracts for global clients on Upwork, earning ₹30,000–₹1,00,000/month — or you could still be waiting for things to change. The choice is today.</p>
+        <div class="guarantee-list">
+          <div class="guarantee-item">
+            <span class="gi-icon">🛡️</span>
+            <div class="gi-text">
+              <h4>100% Money-Back Guarantee</h4>
+              <p>Complete the course sincerely. If it doesn't add career value, we refund 100% — no questions asked.</p>
+            </div>
+          </div>
+          <div class="guarantee-item">
+            <span class="gi-icon">⚡</span>
+            <div class="gi-text">
+              <h4>Lifetime Access to All Materials</h4>
+              <p>Recorded lectures, reading resources, draft contracts — all yours forever, even after the batch ends.</p>
+            </div>
+          </div>
+          <div class="guarantee-item">
+            <span class="gi-icon">🎓</span>
+            <div class="gi-text">
+              <h4>Verified Certificate of Completion</h4>
+              <p>Issued by Lawctopus Law School. Add it to your LinkedIn, CV, and Upwork profile.</p>
+            </div>
+          </div>
+          <div class="guarantee-item">
+            <span class="gi-icon">🤝</span>
+            <div class="gi-text">
+              <h4>Dedicated Support Throughout</h4>
+              <p>Learning Manager support, WhatsApp reminders, and email assistance at every step.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pricing-card fade-up delay-200">
+        <div class="pc-content">
+          <div class="pc-badge">🔥 Registration Deadline: June 30, 2026</div>
+          <div class="pc-title">6-Month Expert Course</div>
+          <div class="pc-subtitle">Mastering Contract Drafting & Freelancing · July 1 – Dec 31, 2026</div>
+          <div class="pc-price-row">
+            <div class="pc-original">₹60,000</div>
+            <div>
+              <span class="pc-main-price">₹24,999</span>
+              <span class="pc-per"> only</span>
+            </div>
+          </div>
+          <div class="pc-save">🎉 You save ₹35,001 — 58% OFF</div>
+
+          <div class="pc-emi">
+            <p>EMI available — starting at <strong>₹2,500/month</strong></p>
+          </div>
+
+          <div class="pc-divider"></div>
+          <div class="pc-includes-label">Everything included</div>
+          <div class="pc-features">
+            <div class="pc-feat"><span class="chk">✓</span> 55 Live Classes with India's top lawyers</div>
+            <div class="pc-feat"><span class="chk">✓</span> Draft 24+ real-world agreements</div>
+            <div class="pc-feat"><span class="chk">✓</span> 17 assignments with personal feedback</div>
+            <div class="pc-feat"><span class="chk">✓</span> 800+ pages of practical reading material</div>
+            <div class="pc-feat"><span class="chk">✓</span> Freelancing training on Upwork & Fiverr</div>
+            <div class="pc-feat"><span class="chk">✓</span> AI for lawyers workshop + Prism access</div>
+            <div class="pc-feat"><span class="chk">✓</span> Certificate + Lifetime access</div>
+            <div class="pc-feat"><span class="chk">✓</span> 1-on-1 career coaching sessions</div>
+          </div>
+
+          <a href="https://www.lawctopuslawschool.com" class="pc-cta" target="_blank">
+            Enroll Now — Secure Your Seat →
+          </a>
+          <div class="pc-footer">
+            <p>Secure checkout · Instant enrollment confirmation</p>
+            <div class="pc-secure">
+              <span class="pc-secure-item">🔒 Secured Payment</span>
+              <span class="pc-secure-item">✅ Instant Access</span>
+              <span class="pc-secure-item">🛡️ Money-Back Guarantee</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FAQ
+============================================================ -->
+<section class="faq-section section" id="faq">
+  <div class="container">
+    <div class="faq-layout">
+      <div class="faq-side fade-up">
+        <span class="section-label">FAQ</span>
+        <h2 class="section-title">Questions? We've got answers.</h2>
+        <p>Everything you need to know before enrolling. Still have doubts? Drop us a message.</p>
+        <div class="faq-contact">
+          <h4>📧 Talk to our team</h4>
+          <p>Email us at <a href="mailto:courses@lawctopus.com">courses@lawctopus.com</a> or call <a href="tel:+919214883452">+91 92148 83452</a>. We respond within 24 hours.</p>
+        </div>
+      </div>
+      <div class="faq-list fade-up delay-200">
+
+        <div class="faq-item active">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            Who is this course best suited for?
+            <span class="faq-plus">+</span>
+          </div>
+          <div class="faq-answer open">
+            <div class="faq-answer-inner">This course is ideal for law students (any year), young lawyers with 0–4 years of experience, CAs and business professionals who deal with contracts, and freelancing enthusiasts who want to earn online. No prior drafting experience is required — the course starts from fundamentals and builds to expert level.</div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            Are the sessions live or recorded?
+            <span class="faq-plus">+</span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">Both! There are 55 live interactive sessions where you can ask questions in real time. Every live session is also recorded and uploaded within 48 hours, so you never miss a class. Additionally, 75+ recorded lectures are pre-loaded at the start of the course.</div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            How much time do I need to commit per week?
+            <span class="faq-plus">+</span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">For professionals: approximately 5–6 hours per week. For law students: approximately 6–7 hours per week. This includes attending live sessions, watching recordings if you miss any, completing reading modules, and submitting assignments.</div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            How does the money-back guarantee work?
+            <span class="faq-plus">+</span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">If you complete the course sincerely (submit all assignments, pass evaluations) and still feel it hasn't added value to your career, email support@lawctopus.com within 10 days of the batch's closing session. We'll review and process your refund within 10 working days — no questions asked.</div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            Will I actually be able to find freelancing clients after this?
+            <span class="faq-plus">+</span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">Yes — the freelancing modules are taught by Anup Menon, a top-rated Upwork freelancer himself. He'll walk you through setting up your profile, writing winning proposals, and getting your first client. The faculty also share direct Upwork opportunities with learners throughout the course.</div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            What is the batch schedule? When does it start?
+            <span class="faq-plus">+</span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">The current batch runs from July 1 to December 31, 2026. The registration deadline is June 30, 2026. The batch begins with a live Orientation Session that explains how to get the maximum benefit from the course.</div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            What certificate will I receive?
+            <span class="faq-plus">+</span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">All students who complete the course receive a Completion Certificate from Lawctopus Law School. Top performers are also awarded a Merit Certificate. These certificates can be added to your LinkedIn profile, CV, and freelancing platforms to increase credibility.</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FINAL CTA
+============================================================ -->
+<section class="final-cta">
+  <div class="container">
+    <div class="final-cta-inner fade-up">
+      <h2>Your legal career transformation starts July 1.</h2>
+      <p>Spots are limited. Registration closes June 30, 2026. Don't let another year pass without the skills that change everything.</p>
+      <div class="final-cta-btns">
+        <a href="https://www.lawctopuslawschool.com" class="btn btn-primary btn-xl" target="_blank">
+          Enroll Now — ₹24,999
+        </a>
+        <a href="mailto:courses@lawctopus.com" class="btn btn-ghost btn-xl">
+          Talk to an Advisor
+        </a>
+      </div>
+      <div class="urgency-row">
+        <div class="urgency-badge">
+          <span class="fire">🔥</span> Registration closes June 30, 2026 · Batch starts July 1
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+============================================================ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div style="display:flex;align-items:center;gap:10px;">
+          <div style="width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,#4F46E5,#7C3AED);display:flex;align-items:center;justify-content:center;color:white;font-weight:800;font-size:13px;">LLS</div>
+          <span style="color:white;font-weight:800;font-size:17px;letter-spacing:-0.02em;">Lawctopus Law School</span>
+        </div>
+        <p class="footer-brand-desc">India's leading practical legal education platform. Trusted by 20,000+ law students, lawyers, and professionals across India.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Course</h4>
+        <ul>
+          <li><a href="#curriculum">Curriculum</a></li>
+          <li><a href="#outcomes">Outcomes</a></li>
+          <li><a href="#faculty">Faculty</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Refund Policy</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:courses@lawctopus.com">courses@lawctopus.com</a></li>
+          <li><a href="tel:+919214883452">+91 92148 83452</a></li>
+          <li><a href="#">11AM – 7PM (Mon–Sat)</a></li>
+          <li><a href="#">Chandigarh, India</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2026 Lawctopus Law School. All rights reserved.</div>
+      <div class="footer-social">
+        <a href="#" class="social-btn" title="LinkedIn">in</a>
+        <a href="#" class="social-btn" title="Twitter">𝕏</a>
+        <a href="#" class="social-btn" title="Instagram">◎</a>
+        <a href="#" class="social-btn" title="YouTube">▶</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Mobile Sticky CTA -->
+<div class="mobile-sticky" id="mobileSticky">
+  <div class="ms-info">
+    <strong>₹24,999</strong>
+    <span><s>₹60,000</s> · Deadline: June 30</span>
+  </div>
+  <a href="#pricing" class="ms-btn">Enroll Now</a>
+</div>
+
+<!-- ============================================================
+     JAVASCRIPT
+============================================================ -->
+<script>
+  // === NAVBAR SCROLL ===
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 60) navbar.classList.add('scrolled');
+    else navbar.classList.remove('scrolled');
+  });
+
+  // === MOBILE MENU ===
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  const mobileClose = document.getElementById('mobileClose');
+  hamburger.addEventListener('click', () => mobileMenu.classList.add('open'));
+  mobileClose.addEventListener('click', () => mobileMenu.classList.remove('open'));
+  function closeMobile() { mobileMenu.classList.remove('open'); }
+
+  // === CURRICULUM ACCORDION ===
+  function toggleMonth(header) {
+    const card = header.closest('[data-month]');
+    const body = card.querySelector('.month-body');
+    const isActive = card.classList.contains('active');
+    // Close all
+    document.querySelectorAll('[data-month]').forEach(c => {
+      c.classList.remove('active');
+      c.querySelector('.month-body').classList.remove('open');
+    });
+    // Open clicked if it was closed
+    if (!isActive) {
+      card.classList.add('active');
+      body.classList.add('open');
+    }
+  }
+
+  // === FAQ ACCORDION ===
+  function toggleFaq(questionEl) {
+    const item = questionEl.closest('.faq-item');
+    const answer = item.querySelector('.faq-answer');
+    const isActive = item.classList.contains('active');
+    document.querySelectorAll('.faq-item').forEach(i => {
+      i.classList.remove('active');
+      i.querySelector('.faq-answer').classList.remove('open');
+    });
+    if (!isActive) {
+      item.classList.add('active');
+      answer.classList.add('open');
+    }
+  }
+
+  // === TESTIMONIALS CAROUSEL ===
+  const track = document.getElementById('testimonialsTrack');
+  const dots = document.querySelectorAll('.carousel-dot');
+  let currentSlide = 0;
+  let slidesPerView = window.innerWidth > 1024 ? 3 : window.innerWidth > 768 ? 2 : 1;
+
+  function getSlideWidth() {
+    const card = track.querySelector('.testimonial-card');
+    return card ? card.offsetWidth + 20 : 400;
+  }
+  function updateCarousel(idx) {
+    const maxSlide = track.querySelectorAll('.testimonial-card').length - slidesPerView;
+    currentSlide = Math.max(0, Math.min(idx, maxSlide));
+    track.style.transform = `translateX(-${currentSlide * getSlideWidth()}px)`;
+    dots.forEach((d, i) => d.classList.toggle('active', i === currentSlide));
+  }
+  document.getElementById('prevBtn').addEventListener('click', () => updateCarousel(currentSlide - 1));
+  document.getElementById('nextBtn').addEventListener('click', () => updateCarousel(currentSlide + 1));
+  dots.forEach(dot => dot.addEventListener('click', () => updateCarousel(+dot.dataset.dot)));
+
+  // Auto-play carousel
+  let autoPlay = setInterval(() => {
+    const maxSlide = track.querySelectorAll('.testimonial-card').length - slidesPerView;
+    updateCarousel(currentSlide >= maxSlide ? 0 : currentSlide + 1);
+  }, 4500);
+  track.addEventListener('mouseenter', () => clearInterval(autoPlay));
+  track.addEventListener('mouseleave', () => {
+    autoPlay = setInterval(() => {
+      const maxSlide = track.querySelectorAll('.testimonial-card').length - slidesPerView;
+      updateCarousel(currentSlide >= maxSlide ? 0 : currentSlide + 1);
+    }, 4500);
+  });
+  window.addEventListener('resize', () => {
+    slidesPerView = window.innerWidth > 1024 ? 3 : window.innerWidth > 768 ? 2 : 1;
+    updateCarousel(0);
+  });
+
+  // === SCROLL ANIMATIONS ===
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in-view');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -60px 0px' });
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+  // === ANIMATED COUNTERS ===
+  function animateCounter(el, target, suffix) {
+    const duration = 2000;
+    const start = Date.now();
+    const timer = setInterval(() => {
+      const elapsed = Date.now() - start;
+      const progress = Math.min(elapsed / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      const current = Math.round(eased * target);
+      el.innerHTML = current >= 1000 ? (current >= 10000 ? '20,000' : current.toLocaleString()) : current;
+      if (progress >= 1) { clearInterval(timer); el.innerHTML = target >= 10000 ? '20,000+' : target; }
+    }, 16);
+  }
+  const counterObs = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const el = entry.target;
+        const count = parseInt(el.dataset.count);
+        if (!isNaN(count)) animateCounter(el, count, '+');
+        counterObs.unobserve(el);
+      }
+    });
+  }, { threshold: 0.5 });
+  document.querySelectorAll('[data-count]').forEach(el => counterObs.observe(el));
+
+  // === SKILL BAR ANIMATION ===
+  const skillObs = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.querySelectorAll('.skill-bar-fill').forEach(bar => {
+          const width = bar.style.width;
+          bar.style.width = '0';
+          setTimeout(() => { bar.style.width = width; }, 200);
+        });
+        skillObs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.3 });
+  document.querySelectorAll('.wmcard-skills').forEach(el => skillObs.observe(el));
+
+  // === MOBILE STICKY CTA VISIBILITY ===
+  const mobileSticky = document.getElementById('mobileSticky');
+  const pricingSection = document.getElementById('pricing');
+  function updateMobileSticky() {
+    if (window.innerWidth > 768) { mobileSticky.style.display = 'none'; return; }
+    const heroBottom = document.getElementById('hero').getBoundingClientRect().bottom;
+    const pricingTop = pricingSection.getBoundingClientRect().top;
+    if (heroBottom < 0 && pricingTop > window.innerHeight) {
+      mobileSticky.style.display = 'flex';
+    } else {
+      mobileSticky.style.display = 'none';
+    }
+  }
+  window.addEventListener('scroll', updateMobileSticky);
+  window.addEventListener('resize', updateMobileSticky);
+</script>
+</body>
+</html>
